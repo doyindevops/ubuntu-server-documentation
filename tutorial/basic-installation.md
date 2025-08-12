@@ -61,17 +61,26 @@ After a few moments, the installer will start in its language selection screen.
 
 ## Using the installer
 
-The installer is designed to be easy to use and have sensible defaults so for a first install you can mostly just accept the defaults for the most straightforward install:
+The installer is designed to be easy to use and has sensible defaults. For a first installation, you can usually accept the defaults for the most straightforward setup. However, the steps below include a few best practices for new users:
 
- * Choose your language
- * Update the installer (if offered)
- * Select your keyboard layout
- * Do not configure networking (the installer attempts to configure wired network interfaces via {term}`DHCP`, but you can continue without networking if this fails)
- * Do not configure a proxy or custom mirror unless you have to in your network
- * For storage, leave "use an entire disk" checked, and choose a disk to install to, then select "Done" on the configuration screen and confirm the install
- * Enter a username, hostname and password
- * On the SSH and snap screens, select "Done"
- * You will now see log messages as the install is completed
- * Select restart when this is complete, and log in using the username and password provided
+* Choose your preferred language.
 
+* Update the installer if prompted to ensure you have the latest fixes.
+
+* Select your keyboard layout (verify special characters if using a non-English layout).
+
+* Do not configure networking unless required; the installer will attempt to configure wired network interfaces via {term}DHCP. If this fails, you can continue without networking and configure it later.
+
+* Do not configure a proxy or custom mirror unless required by your network environment.
+
+* For storage, leave "use an entire disk" checked, then select the target disk. Double-check the disk size and label to avoid overwriting important data. Select "Done" on the configuration screen and confirm the install.
+
+* Enter a username, hostname, and password.
+
+* On the SSH and snap screens, select "Done".
+
+* During the installation process, you will see log messages.
+
+* When the installation is complete, select "Restart" and remove the installation media (USB/DVD). Log in with the username and password you created.
+  
 If you need more details, however, the Ubuntu installer has [its own documentation](https://canonical-subiquity.readthedocs-hosted.com/en/latest/index.html), including a [screen-by-screen guide](https://canonical-subiquity.readthedocs-hosted.com/en/latest/tutorial/screen-by-screen.html).
